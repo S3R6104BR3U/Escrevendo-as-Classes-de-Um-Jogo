@@ -38,13 +38,13 @@ class Heroi {
     }
 }
 
-const sergio = new heroi('Sergio', 37, 'mago', 'm')
-const leon = new heroi('Leon', 26, 'guerreiro', 'm')
-const neo = new heroi('Neo', 28, 'monge', 'm')
-const naruto = new heroi('Naruto', 22, 'ninja', 'm')
-const hinata = new heroi('Hinata', 21, 'kunoichi', 'f')
-const alissa = new heroi('Alissa', 20, 'arqueira', 'f')
-const rock = new heroi('Rock', 18, 'guerreiro', 'm')
+const sergio = new Heroi('Sergio', 37, 'mago', 'm')
+const leon = new Heroi('Leon', 26, 'guerreiro', 'm')
+const neo = new Heroi('Neo', 28, 'monge', 'm')
+const naruto = new Heroi('Naruto', 22, 'ninja', 'm')
+const hinata = new Heroi('Hinata', 21, 'kunoichi', 'f')
+const alissa = new Heroi('Alissa', 20, 'arqueira', 'f')
+const rock = new Heroi('Rock', 18, 'guerreiro', 'm')
 
 
 sergio.atacar()
