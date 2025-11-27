@@ -1,5 +1,5 @@
 # Escrevendo as Classes de Um Jogo
-## 
+## Projeto desenvolvido como resposta ao desafio de projeto do bootcamp Santander 2025 - Fundamentos de Lógica de Programação
 ## O Desafio
 ### Instruções para entrega
 **O Que deve ser utilizado**
