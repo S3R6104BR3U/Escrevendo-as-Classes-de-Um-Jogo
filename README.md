@@ -37,3 +37,7 @@ Ao final deve se exibir uma mensagem:
 - "o {tipo} atacou usando {ataque}"
   ex: mago atacou usando magia
   guerreiro atacou usando espada
+
+## Execução
+- Para se executar o código deve-se ter instalado o NodeJS (ou usa-lo em uma IDE online)
+No terminal, localizando a pastar "Escrevendo-as-Classes-de-Um-Jogo" onde esta o arquivo script.js digitar o comando "node scritp.js"
